@@ -1,0 +1,52 @@
+
+multi_agent_ecommerce/
+│
+├── agents/
+│   ├── __init__.py
+│   ├── product_agent.py
+│   ├── order_agent.py
+│   ├── analytics_agent.py
+│   ├── support_agent.py
+│   ├── pricing_agent.py
+│   ├── validation_agent.py
+│   └── supervisor.py
+│
+├── backend/
+│   ├── __init__.py
+│   ├── config.py
+│   ├── llm.py
+│   └── routes.py
+│
+├── database/
+│   ├── __init__.py
+│   └── database.py
+│
+├── graph/
+│   ├── __init__.py
+│   ├── state.py
+│   ├── nodes.py
+│   └── workflow.py
+│
+├── prompts/
+│   ├── __init__.py
+│   └── system_prompts.py
+│
+├── tools/
+│   ├── __init__.py
+│   ├── product_api.py
+│   ├── order_api.py
+│   └── analytics_tools.py
+│
+├── tests/
+│   ├── __init__.py
+│   ├── test_apis.py
+│   ├── test_tools.py
+│   └── test_tool_calling.py
+│
+├── frontend/
+│   └── app.py
+│
+├── .env
+├── .gitignore
+├── main.py
+└── requirements.txt

@@ -1,0 +1,14 @@
+﻿.env
+.env.*
+!.env.example
+data/*.db
+data/*.db-wal
+data/*.db-shm
+.pytest_cache/
+__pycache__/
+*.pyc
+node_modules/
+dist/
+data/*.sqlite
+data/*.sqlite-shm
+data/*.sqlite-wal
